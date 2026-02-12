@@ -1,0 +1,26 @@
+body {
+    min-height: 100vh;
+    background:
+        radial-gradient(circle at top left, #6366f1, transparent 40%),
+        radial-gradient(circle at bottom right, #0ea5e9, transparent 40%),
+        linear-gradient(135deg, #020617, #020617);
+    color: #e5e7eb;
+}
+
+#map {
+    height: 420px;
+    border-radius: 18px;
+    box-shadow: 0 25px 60px rgba(0,0,0,0.5);
+    animation: fadeIn 0.9s ease;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

@@ -1,0 +1,44 @@
+body {
+    background: linear-gradient(135deg, #0f172a, #020617);
+    min-height: 100vh;
+    color: white;
+}
+
+/* HERO */
+.hero {
+    padding: 50px 15px;
+    background: radial-gradient(circle at top, #38bdf8, transparent 60%);
+}
+
+/* FORECAST CARD */
+.forecast-card {
+    background: linear-gradient(135deg, #1e293b, #020617);
+    border-radius: 20px;
+    padding: 25px;
+    text-align: center;
+    box-shadow: 0 15px 30px rgba(0,0,0,0.5);
+    transition: transform 0.3s;
+}
+
+.forecast-card:hover {
+    transform: translateY(-8px);
+}
+
+.forecast-icon {
+    font-size: 64px;
+    margin-bottom: 10px;
+}
+
+.temp {
+    font-size: 32px;
+    font-weight: bold;
+}
+
+.desc {
+    opacity: 0.85;
+}
+
+.date {
+    font-size: 18px;
+    font-weight: 600;
+}

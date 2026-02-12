@@ -1,0 +1,76 @@
+/* ===== Background ===== */
+body {
+    min-height: 100vh;
+    background:
+        radial-gradient(circle at top left, #4f46e5, transparent 40%),
+        radial-gradient(circle at bottom right, #06b6d4, transparent 40%),
+        linear-gradient(135deg, #020617, #020617);
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* ===== Title ===== */
+.title {
+    text-align: center;
+    color: white;
+    margin-top: 30px;
+    font-weight: 600;
+}
+
+/* ===== Card ===== */
+.login-card {
+    max-width: 850px;
+    border-radius: 20px;
+    background: rgba(255, 255, 255, 0.85);
+    backdrop-filter: blur(15px);
+    overflow: hidden;
+}
+
+/* ===== Left Section ===== */
+.left-box {
+    background: linear-gradient(135deg, #4f46e5, #9333ea);
+    color: white;
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.left-box h2 {
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.left-box p {
+    opacity: 0.9;
+    margin-top: 10px;
+}
+
+/* ===== Inputs ===== */
+.form-control {
+    border-radius: 12px;
+    padding: 10px 14px;
+}
+
+.form-control:focus {
+    border-color: #4f46e5;
+    box-shadow: 0 0 0 0.2rem rgba(79,70,229,0.25);
+}
+
+/* ===== Button ===== */
+.btn-primary {
+    background: linear-gradient(135deg, #4f46e5, #06b6d4);
+    border: none;
+    border-radius: 12px;
+}
+
+.btn-primary:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 6px 15px rgba(79,70,229,0.4);
+}
+
+/* ===== Responsive ===== */
+@media(max-width: 768px) {
+    .left-box {
+        display: none;
+    }
+}

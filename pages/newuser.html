@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="/CSS/newuser.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+   <form id="form">
+   
+
+    <div class="container">
+        <div class="row justify-content-center">
+            <div class="col-7 col-sm-10 col-md-7 col-lg-9">
+
+                <div class="card shadow-sm p-4">
+                <h2 id="signup" class="text-center mt-4">Sign Up</h2>
+                    <!-- Name Row -->
+                    <div class="row mb-3 g-2">
+                        <div class="col col-md-4">
+                            <input id="fname" type="text" class="form-control" placeholder="First Name">
+                        </div>
+                        <div class="col col-md-4">
+                            <input type="text" class="form-control" placeholder="Middle Name">
+                        </div>
+                        <div class="col col-md-4">
+                            <input type="text" class="form-control" placeholder="Last Name">
+                        </div>
+                    </div>
+
+                    <!-- Email -->
+                    <input id="email" type="email" class="form-control mb-3"
+                        placeholder="Enter your Email">
+
+                    <!-- Password -->
+                    <input id="p1" type="password" class="form-control mb-3"
+                        placeholder="Enter your Password">
+
+                    <!-- Confirm Password -->
+                    <input id="p2" type="password" class="form-control mb-3"
+                        placeholder="Confirm Password">
+
+                    <div id="msg" class="text-center mb-2"></div>
+
+                    <div class="d-grid mt-2">
+                        <button id="Submit" type="submit" class="btn btn-primary">
+                            Submit
+                        </button>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </div>
+</form>
+
+    <script src="/js/signup.js" defer></script>
+</body>
+
+</html>

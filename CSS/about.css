@@ -1,0 +1,31 @@
+body {
+    min-height: 100vh;
+    background:
+        radial-gradient(circle at top left, #6366f1, transparent 40%),
+        radial-gradient(circle at bottom right, #0ea5e9, transparent 40%),
+        linear-gradient(135deg, #020617, #020617);
+    font-family: "Poppins", "Segoe UI", sans-serif;
+}
+
+.card {
+    background: rgba(255, 255, 255, 0.12);
+    backdrop-filter: blur(14px);
+    border-radius: 18px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    color: #f8fafc;
+    box-shadow: 0 25px 60px rgba(0,0,0,0.45);
+}
+
+.section-title {
+    color: #c7d2fe;
+    margin-bottom: 15px;
+}
+
+ul li {
+    margin-bottom: 8px;
+}
+
+h1 {
+    font-weight: 600;
+    letter-spacing: 1px;
+}
